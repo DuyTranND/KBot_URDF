@@ -1,0 +1,662 @@
+<?xml version="1.0" ?>
+<robot name="Kbot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find Kbot_description)/urdf/materials.xacro" />
+<xacro:include filename="$(find Kbot_description)/urdf/Kbot.trans" />
+<xacro:include filename="$(find Kbot_description)/urdf/Kbot.gazebo" />
+<link name="base_link">
+  <inertial>
+    <origin xyz="-7.633003563175465e-05 0.004113844110290479 0.16949370728468494" rpy="0 0 0"/>
+    <mass value="24.60595398161908"/>
+    <inertia ixx="0.293221" iyy="0.339433" izz="0.105992" ixy="2e-06" iyz="0.000128" ixz="0.000171"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="LowBicep_Left">
+  <inertial>
+    <origin xyz="0.003245216005883154 0.0028377205060977424 0.05957032310641312" rpy="0 0 0"/>
+    <mass value="1.347290806241863"/>
+    <inertia ixx="0.003808000001221879" iyy="0.003553000000000039" izz="0.001934999998778082" ixy="1.099999736254513e-05" iyz="-0.0001770000001637394" ixz="4.099997209044644e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/LowBicep_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/LowBicep_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Wrist_Left">
+  <inertial>
+    <origin xyz="-0.00024426835987361914 1.9387938267626437e-06 0.019666133621277868" rpy="0 0 0"/>
+    <mass value="0.31770373341681946"/>
+    <inertia ixx="9.599999999999916e-05" iyy="0.00010900000000000002" izz="0.0001540000000000008" ixy="-5.960668865818101e-14" iyz="6.70544172233479e-13" ixz="-3.999999999994001e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Wrist_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Wrist_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Wrist_Right">
+  <inertial>
+    <origin xyz="0.0002442683599045437 -1.3173420953955769e-06 0.01966613225710322" rpy="0 0 0"/>
+    <mass value="0.3177037334168079"/>
+    <inertia ixx="9.599999999999916e-05" iyy="0.000109" izz="0.00015400000000000082" ixy="-8.272924284398532e-19" iyz="-9.307039819959256e-18" ixz="3.999999999994002e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Wrist_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Wrist_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="UpBicep_Left">
+  <inertial>
+    <origin xyz="-0.05028834140284067 -0.0066727803605329756 -0.03141325494014025" rpy="0 0 0"/>
+    <mass value="1.4544082780082794"/>
+    <inertia ixx="0.0027969999879004725" iyy="0.006651000012099532" izz="0.007230999999999994" ixy="-0.0004059999425719325" iyz="2.499999828645687e-05" ixz="0.0001150000003725644"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/UpBicep_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/UpBicep_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Forearm_Left">
+  <inertial>
+    <origin xyz="-0.014454090614006957 0.04484942136359335 0.01368285526456665" rpy="0 0 0"/>
+    <mass value="0.9576839040655005"/>
+    <inertia ixx="0.0026940000000000306" iyy="0.0014979999980330332" izz="0.002625000001966936" ixy="0.00010200000035748913" iyz="-6.599998320648001e-05" ixz="2.3999998480066357e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Forearm_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Forearm_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="UpBicep_Right">
+  <inertial>
+    <origin xyz="-0.050288388376951744 0.0066727697044681 -0.03141325747467479" rpy="0 0 0"/>
+    <mass value="1.4544084739877694"/>
+    <inertia ixx="0.002797000000000084" iyy="0.006650999999999911" izz="0.007231000000000005" ixy="0.0004060000000004104" iyz="-2.4999999999951917e-05" ixz="0.00011499999999995543"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/UpBicep_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/UpBicep_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="LowBicep_Right">
+  <inertial>
+    <origin xyz="-0.003243144638887188 0.0028377463471975064 0.0595702028911357" rpy="0 0 0"/>
+    <mass value="1.3472933058304901"/>
+    <inertia ixx="0.0038079999999999854" iyy="0.0035510000000000337" izz="0.0019329999999999805" ixy="-1.100000000000579e-05" iyz="-0.00017699999999983462" ixz="-4.1000000000370635e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/LowBicep_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/LowBicep_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Forearm_Right">
+  <inertial>
+    <origin xyz="0.014454173592122472 0.04484947011276542 0.013682861629438634" rpy="0 0 0"/>
+    <mass value="0.957686972911327"/>
+    <inertia ixx="0.002694000000000021" iyy="0.0014979999999999926" izz="0.0026249999999999863" ixy="-0.00010199999999987384" iyz="-6.600000000011904e-05" ixz="-2.4000000000003724e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Forearm_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Forearm_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="HipYoke_Right">
+  <inertial>
+    <origin xyz="-0.0048161863771585805 -0.005207319201002178 0.039736894355877204" rpy="0 0 0"/>
+    <mass value="1.5030982666793362"/>
+    <inertia ixx="0.003345000000000098" iyy="0.002541" izz="0.003615999999999902" ixy="-0.0002379999999999753" iyz="0.00023900000000002462" ixz="0.00047300000000002803"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/HipYoke_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/HipYoke_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="HipYoke_Left">
+  <inertial>
+    <origin xyz="-0.0048161479965373715 0.005207268530468075 0.03973683836614578" rpy="0 0 0"/>
+    <mass value="1.5031000989807575"/>
+    <inertia ixx="0.003345000000000098" iyy="0.0025410000000000987" izz="0.003615999999999803" ixy="0.00023799999999987747" iyz="-0.00023900000000024696" ixz="0.00047300000000007725"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/HipYoke_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/HipYoke_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="UpperThigh_Left">
+  <inertial>
+    <origin xyz="-0.05999673359638546 0.00019030288552787607 0.0261830555169819" rpy="0 0 0"/>
+    <mass value="4.712777840905191"/>
+    <inertia ixx="0.007493" iyy="0.021062000000000008" izz="0.021958999999999992" ixy="-3.999999998513149e-06" iyz="-2.20000000000091e-05" ixz="-0.0008090000000000028"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/UpperThigh_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/UpperThigh_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="LowerThigh_Left">
+  <inertial>
+    <origin xyz="-0.0013737502996099122 0.013296098498145462 0.1722989698544149" rpy="0 0 0"/>
+    <mass value="6.694424202776929"/>
+    <inertia ixx="0.04409000000000011" iyy="0.039937999999999" izz="0.011460000000000888" ixy="0.0005349999999998991" iyz="-0.004291000000003274" ixz="0.003175999999999501"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/LowerThigh_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/LowerThigh_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Shin_Left">
+  <inertial>
+    <origin xyz="0.026537602545321486 0.09733343308231923 0.01849086628225138" rpy="0 0 0"/>
+    <mass value="3.7525773847403796"/>
+    <inertia ixx="0.03759700000000011" iyy="0.007791999999999539" izz="0.037145000000000344" ixy="-0.0005559999999969153" iyz="-0.001677999999996962" ixz="2.400000000023102e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Shin_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Shin_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="UpperThigh_Right">
+  <inertial>
+    <origin xyz="-0.059996558039093054 -0.00023580560540503972 0.02618337073421" rpy="0 0 0"/>
+    <mass value="4.712741293555166"/>
+    <inertia ixx="0.007493000000000001" iyy="0.021061999999999994" izz="0.021959000000000006" ixy="-6.000000001319532e-06" iyz="2.199999999982358e-05" ixz="-0.000809000000000003"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/UpperThigh_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/UpperThigh_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="LowerThigh_Right">
+  <inertial>
+    <origin xyz="0.0013737154143193997 0.013296057167402961 0.17229889526415765" rpy="0 0 0"/>
+    <mass value="6.694427509615897"/>
+    <inertia ixx="0.04408975848159853" iyy="0.039937999999999224" izz="0.011460241518402239" ixy="-0.0005347990075505565" iyz="-0.004290400216943192" ixz="-0.003176658100442585"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/LowerThigh_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/LowerThigh_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Shin_Right">
+  <inertial>
+    <origin xyz="-0.026537239697949827 0.0973327439637143 0.01849098948094174" rpy="0 0 0"/>
+    <mass value="3.75259670236798"/>
+    <inertia ixx="0.037598000000000124" iyy="0.0077924795400580536" izz="0.037145520459941815" ixy="0.0005559826845420579" iyz="-0.001678101066356982" ixz="-2.3414834750030973e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Shin_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Shin_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Foot_Right">
+  <inertial>
+    <origin xyz="-0.020715970934998523 0.03741351713073626 0.011696976350578285" rpy="0 0 0"/>
+    <mass value="2.757160946526931"/>
+    <inertia ixx="0.0015410000000000733" iyy="0.009217890864286541" izz="0.008854109135713386" ixy="0.0003910140673941466" iyz="-7.32715053008627e-05" ixz="1.870826289266499e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Foot_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Foot_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Foot_Left">
+  <inertial>
+    <origin xyz="0.020715913166875977 0.03741356060302694 0.011697011298962074" rpy="0 0 0"/>
+    <mass value="2.7571608123856217"/>
+    <inertia ixx="0.0015410000000000807" iyy="0.009217999999999903" izz="0.008854000000000015" ixy="-0.0003910000000007959" iyz="-7.30000000000396e-05" ixz="-1.899999999995202e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Foot_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Foot_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Head">
+  <inertial>
+    <origin xyz="0.00015100359628528222 -0.027102911122919324 0.10803444823011094" rpy="0 0 0"/>
+    <mass value="5.418532711379682"/>
+    <inertia ixx="0.026484" iyy="0.029859" izz="0.020646" ixy="0.000107" iyz="0.001941" ixz="8.1e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Head.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Head.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Hip">
+  <inertial>
+    <origin xyz="-1.1279455396633518e-05 0.0005964750460052597 -0.05880826220243896" rpy="0 0 0"/>
+    <mass value="11.378521545359025"/>
+    <inertia ixx="0.027139" iyy="0.026699" izz="0.026809" ixy="-1e-06" iyz="-0.00011" ixz="-4e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Hip.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Hip.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Shoulder_Right">
+  <inertial>
+    <origin xyz="0.003158095354139815 -0.007737128594061735 0.04737973538343732" rpy="0 0 0"/>
+    <mass value="1.6445624738793738"/>
+    <inertia ixx="0.004066" iyy="0.003345" izz="0.003776999999999999" ixy="-9.999999999517068e-07" iyz="0.00046700000000000013" ixz="3.999999999970114e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Shoulder_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Shoulder_Right.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Shoulder_Left">
+  <inertial>
+    <origin xyz="0.003157768463481447 0.007737603873039431 0.04737901487801089" rpy="0 0 0"/>
+    <mass value="1.644554606924849"/>
+    <inertia ixx="0.004065999999880793" iyy="0.0033449999999998065" izz="0.003777000000119401" ixy="1.000006958719529e-06" iyz="-0.00046699999998500973" ixz="4.000004306358901e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Shoulder_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find Kbot_description)/meshes/Shoulder_Left.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="Left_Shoulder_Yaw_RS02" type="revolute">
+  <origin xyz="-0.142 -0.013 -0.0315" rpy="-1.570796326795 0.0 1.570796326795"/>
+  <parent link="UpBicep_Left"/>
+  <child link="LowBicep_Left"/>
+  <axis xyz="0.0 -0.0 1.0"/>
+  <limit upper="1.671886" lower="-1.671886" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Left_Wrist_RS00" type="revolute">
+  <origin xyz="-0.01735 0.1085 0.020548" rpy="-1.570796326795 -0.0 -0.0"/>
+  <parent link="Forearm_Left"/>
+  <child link="Wrist_Left"/>
+  <axis xyz="-0.0 -0.0 1.0"/>
+  <limit upper="1.37881" lower="-1.37881" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Right_Wrist_RS00" type="revolute">
+  <origin xyz="0.01735 0.1085 0.020548" rpy="-1.570796326795 -0.0 -0.0"/>
+  <parent link="Forearm_Right"/>
+  <child link="Wrist_Right"/>
+  <axis xyz="-0.0 -0.0 1.0"/>
+  <limit upper="1.37881" lower="-1.37881" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Left_Shoulder_Roll_RS03" type="revolute">
+  <origin xyz="0.0 0.02625 0.08" rpy="-1.570796326795 0.0 -0.0"/>
+  <parent link="Shoulder_Left"/>
+  <child link="UpBicep_Left"/>
+  <axis xyz="0.0 -0.0 1.0"/>
+  <limit upper="1.658063" lower="-0.436332" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Left_Elbow_RS02" type="revolute">
+  <origin xyz="0.022 -0.01 0.137" rpy="1.570796326795 0.0 -1.570796326795"/>
+  <parent link="LowBicep_Left"/>
+  <child link="Forearm_Left"/>
+  <axis xyz="0.0 0.0 1.0"/>
+  <limit upper="0.0" lower="-2.478368" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Right_Shoulder_Roll_RS03" type="revolute">
+  <origin xyz="0.0 -0.02625 0.08" rpy="1.570796326795 -0.0 0.0"/>
+  <parent link="Shoulder_Right"/>
+  <child link="UpBicep_Right"/>
+  <axis xyz="-0.0 0.0 1.0"/>
+  <limit upper="0.436332" lower="-1.658063" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Right_Shoulder_Yaw_RS02" type="revolute">
+  <origin xyz="-0.142 0.013 -0.0315" rpy="-1.570796326795 0.0 1.570796326795"/>
+  <parent link="UpBicep_Right"/>
+  <child link="LowBicep_Right"/>
+  <axis xyz="-0.0 0.0 1.0"/>
+  <limit upper="1.671886" lower="-1.671886" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Right_Elbow_RS02" type="revolute">
+  <origin xyz="-0.022 -0.01 0.137" rpy="1.570796326795 0.0 1.570796326795"/>
+  <parent link="LowBicep_Right"/>
+  <child link="Forearm_Right"/>
+  <axis xyz="0.0 -0.0 1.0"/>
+  <limit upper="2.478368" lower="0.0" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Right_Hip_Pitch_RS04" type="revolute">
+  <origin xyz="-0.055 0.0 -0.064" rpy="0.0 -1.570796326795 -0.0"/>
+  <parent link="Hip"/>
+  <child link="HipYoke_Right"/>
+  <axis xyz="0.0 0.0 1.0"/>
+  <limit upper="1.047198" lower="-2.216568" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Left_Hip_Pitch_RS04" type="revolute">
+  <origin xyz="0.055 0.0 -0.064" rpy="0.0 -1.570796326795 -3.14159265359"/>
+  <parent link="Hip"/>
+  <child link="HipYoke_Left"/>
+  <axis xyz="0.0 0.0 1.0"/>
+  <limit upper="2.216568" lower="-1.047198" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Left_Hip_Roll_RS03" type="revolute">
+  <origin xyz="-0.03 0.02925 0.071" rpy="1.570796326795 -0.0 0.0"/>
+  <parent link="HipYoke_Left"/>
+  <child link="UpperThigh_Left"/>
+  <axis xyz="0.0 0.0 1.0"/>
+  <limit upper="0.20944" lower="-2.268928" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Left_Hip_Yaw_RS03" type="revolute">
+  <origin xyz="-0.142 -0.0 0.02525" rpy="1.570796326795 0.0 -1.570796326795"/>
+  <parent link="UpperThigh_Left"/>
+  <child link="LowerThigh_Left"/>
+  <axis xyz="-0.0 0.0 1.0"/>
+  <limit upper="1.570796" lower="-1.570796" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Left_Knee_RS04" type="revolute">
+  <origin xyz="0.02 0.021 0.212" rpy="1.570796326795 0.0 -1.570796326795"/>
+  <parent link="LowerThigh_Left"/>
+  <child link="Shin_Left"/>
+  <axis xyz="0.0 0.0 1.0"/>
+  <limit upper="2.70526" lower="0.0" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Right_Hip_Roll_RS03" type="revolute">
+  <origin xyz="-0.03 -0.02925 0.071" rpy="-1.570796326795 -0.0 0.0"/>
+  <parent link="HipYoke_Right"/>
+  <child link="UpperThigh_Right"/>
+  <axis xyz="0.0 0.0 1.0"/>
+  <limit upper="2.268928" lower="-0.20944" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Right_Hip_Yaw_RS03" type="revolute">
+  <origin xyz="-0.142 -0.000106 0.02525" rpy="1.570796326795 0.0 -1.570050209546"/>
+  <parent link="UpperThigh_Right"/>
+  <child link="LowerThigh_Right"/>
+  <axis xyz="0.0 0.0 1.0"/>
+  <limit upper="1.570796" lower="-1.570796" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Right_Knee_RS04" type="revolute">
+  <origin xyz="-0.02 0.021 0.212" rpy="1.570796326795 0.0 1.570796326795"/>
+  <parent link="LowerThigh_Right"/>
+  <child link="Shin_Right"/>
+  <axis xyz="0.0 -0.0 1.0"/>
+  <limit upper="0.0" lower="-2.70526" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Right_Ankle_RS00" type="revolute">
+  <origin xyz="-0.03 0.29 0.00395" rpy="-0.0 -0.0 -0.0"/>
+  <parent link="Shin_Right"/>
+  <child link="Foot_Right"/>
+  <axis xyz="0.0 -0.0 1.0"/>
+  <limit upper="1.134464" lower="-0.261799" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Left_Ankle_RS00" type="revolute">
+  <origin xyz="0.03 0.29 0.00395" rpy="0.0 -0.0 0.0"/>
+  <parent link="Shin_Left"/>
+  <child link="Foot_Left"/>
+  <axis xyz="0.0 0.0 1.0"/>
+  <limit upper="0.261799" lower="-1.134464" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Body_Head_Rigid" type="fixed">
+  <origin xyz="9.9e-05 0.000191 0.400711" rpy="0.0 -0.0 0.0"/>
+  <parent link="base_link"/>
+  <child link="Head"/>
+</joint>
+
+<joint name="Body_Hip_Rigid" type="fixed">
+  <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+  <parent link="base_link"/>
+  <child link="Hip"/>
+</joint>
+
+<joint name="Right_Shoulder_Pitch_RS03" type="revolute">
+  <origin xyz="-0.1205 0.0 0.3465" rpy="0.0 -1.570796326795 0.0"/>
+  <parent link="base_link"/>
+  <child link="Shoulder_Right"/>
+  <axis xyz="0.0 0.0 1.0"/>
+  <limit upper="1.047198" lower="-3.490659" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Left_Shoulder_Pitch_RS03" type="revolute">
+  <origin xyz="0.12 0.0 0.3465" rpy="0.0 -1.570796311894 3.14159265359"/>
+  <parent link="base_link"/>
+  <child link="Shoulder_Left"/>
+  <axis xyz="-0.0 0.0 1.0"/>
+  <limit upper="1.047198" lower="-3.490659" effort="100" velocity="100"/>
+</joint>
+
+</robot>

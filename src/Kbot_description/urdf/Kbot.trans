@@ -1,0 +1,224 @@
+<?xml version="1.0" ?>
+<robot name="Kbot" xmlns:xacro="http://www.ros.org/wiki/xacro" >
+
+<transmission name="Left_Shoulder_Yaw_RS02_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Left_Shoulder_Yaw_RS02">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Left_Shoulder_Yaw_RS02_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Left_Wrist_RS00_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Left_Wrist_RS00">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Left_Wrist_RS00_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Right_Wrist_RS00_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Right_Wrist_RS00">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Right_Wrist_RS00_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Left_Shoulder_Roll_RS03_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Left_Shoulder_Roll_RS03">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Left_Shoulder_Roll_RS03_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Left_Elbow_RS02_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Left_Elbow_RS02">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Left_Elbow_RS02_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Right_Shoulder_Roll_RS03_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Right_Shoulder_Roll_RS03">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Right_Shoulder_Roll_RS03_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Right_Shoulder_Yaw_RS02_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Right_Shoulder_Yaw_RS02">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Right_Shoulder_Yaw_RS02_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Right_Elbow_RS02_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Right_Elbow_RS02">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Right_Elbow_RS02_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Right_Hip_Pitch_RS04_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Right_Hip_Pitch_RS04">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Right_Hip_Pitch_RS04_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Left_Hip_Pitch_RS04_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Left_Hip_Pitch_RS04">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Left_Hip_Pitch_RS04_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Left_Hip_Roll_RS03_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Left_Hip_Roll_RS03">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Left_Hip_Roll_RS03_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Left_Hip_Yaw_RS03_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Left_Hip_Yaw_RS03">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Left_Hip_Yaw_RS03_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Left_Knee_RS04_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Left_Knee_RS04">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Left_Knee_RS04_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Right_Hip_Roll_RS03_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Right_Hip_Roll_RS03">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Right_Hip_Roll_RS03_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Right_Hip_Yaw_RS03_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Right_Hip_Yaw_RS03">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Right_Hip_Yaw_RS03_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Right_Knee_RS04_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Right_Knee_RS04">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Right_Knee_RS04_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Right_Ankle_RS00_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Right_Ankle_RS00">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Right_Ankle_RS00_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Left_Ankle_RS00_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Left_Ankle_RS00">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Left_Ankle_RS00_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Right_Shoulder_Pitch_RS03_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Right_Shoulder_Pitch_RS03">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Right_Shoulder_Pitch_RS03_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="Left_Shoulder_Pitch_RS03_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Left_Shoulder_Pitch_RS03">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Left_Shoulder_Pitch_RS03_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+</robot>
